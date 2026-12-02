@@ -3,8 +3,7 @@
 </div>
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=007ACC&center=true&vCenter=true&width=800&lines=Cancer+Screening+ML+Project;Machine+Learning+For+Early+Diagnosis;MCBU+%7C+KOU+%7C+HİTU" alt="Project Header Animation" />
-# OOP-Brain: Artificial Neural Network Library 
-
+  
   <p><b>Developed by the students of Kocaeli, Manisa Celal Bayar and Hitit universities.</b></p>
 </div>
 
@@ -15,9 +14,7 @@
   <img src="https://img.shields.io/badge/Academic_Research-4CAF50?style=for-the-badge" alt="Academic Research" />
 </p>
 
----
-
-## About the Project
+# OOP-Brain: Artificial Neural Network Library 
 
 This project is a machine learning research developed to optimize cancer screening, risk factor detection, and early diagnosis processes. By analyzing patients demographic information, lifestyle habits, and general health status, we predict whether individuals carry a risk of cancer or whether they will adhere to cancer screening programs.
 Brought to life as an interdisciplinary academic study through the knowledge and collaboration of three different universities, this project aims to provide a data-driven decision support mechanism for preventive medicine policies.
