@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Academic_Research-4CAF50?style=for-the-badge" alt="Academic Research" />
 </p>
 
-# OOP-Brain: Artificial Neural Network Library 
+# Cancer Risk Factor Prediction with Machine Learning
 
 This project is a machine learning research developed to optimize cancer screening, risk factor detection, and early diagnosis processes. By analyzing patients demographic information, lifestyle habits, and general health status, we predict whether individuals carry a risk of cancer or whether they will adhere to cancer screening programs.
 Brought to life as an interdisciplinary academic study through the knowledge and collaboration of three different universities, this project aims to provide a data-driven decision support mechanism for preventive medicine policies.
