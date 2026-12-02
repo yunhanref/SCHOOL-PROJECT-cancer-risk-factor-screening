@@ -58,8 +58,7 @@ In our study, the **CDC (Centers for Disease Control and Prevention)** published
 
 To produce meaningful results from tabular survey data, the following data science pipeline was followed:
 
-1.  **Data Preparation:**  CDC BRFSS 2024 veri setinin [Codebook'u](https://www.cdc.gov/brfss/annual_data/2024/zip/codebook24_llcp-v2-508.zip), veri mimarlarınca detaylıca incelenmiş olup, proje konusu kapsamında ana ve bağımsız değişkenler üzerinde tartışılmıştır.
-<div align="center">
+1.  **Data Preparation:**  CDC BRFSS 2024 data set [Codebook'u](https://www.cdc.gov/brfss/annual_data/2024/zip/codebook24_llcp-v2-508.zip) have been examined carefully by data architects to determine independent and dependent variables.
   <img width="885" height="488" alt="CHCOCNC1" src="https://github.com/user-attachments/assets/37263639-0a21-426e-8a13-092f0d1d697a" />
   <p><small>img 1.0 - Main Variable CHCOCNC1</small></p>
   <img width="885" height="489" alt="SMOKE100" src="https://github.com/user-attachments/assets/5b574605-cd30-45c4-aadc-d14a90f1b7a6" />
