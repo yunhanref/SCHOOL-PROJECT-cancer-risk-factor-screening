@@ -3,7 +3,8 @@
 </div>
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=007ACC&center=true&vCenter=true&width=800&lines=Cancer+Screening+ML+Project;Machine+Learning+For+Early+Diagnosis;MCBU+%7C+KOU+%7C+HİTU" alt="Project Header Animation" />
-  
+# OOP-Brain: Artificial Neural Network Library 
+
   <p><b>Developed by the students of Kocaeli, Manisa Celal Bayar and Hitit universities.</b></p>
 </div>
 
